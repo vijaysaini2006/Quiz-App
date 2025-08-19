@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz App - Vijay Saini</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="quiz-container">
+    <h1>Fun Quiz App 🎉</h1>
+    <div id="quiz-box">
+      <h2 id="question">Question text</h2>
+      <ul>
+        <li><button class="option-btn" onclick="selectOption(0)"></button></li>
+        <li><button class="option-btn" onclick="selectOption(1)"></button></li>
+        <li><button class="option-btn" onclick="selectOption(2)"></button></li>
+        <li><button class="option-btn" onclick="selectOption(3)"></button></li>
+      </ul>
+    </div>
+
+    <div class="navigation">
+      <button id="prev-btn" onclick="prevQuestion()">Previous</button>
+      <button id="next-btn" onclick="nextQuestion()">Next</button>
+    </div>
+
+    <div id="result-box" class="hidden">
+      <h2 id="result-text"></h2>
+      <div id="animation"></div>
+      <button onclick="restartQuiz()">Play Again 🔄</button>
+    </div>
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
